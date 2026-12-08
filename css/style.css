@@ -1,0 +1,123 @@
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+::selection {
+  background: #D96B2B;
+  color: #FFFFFF;
+}
+
+a {
+  text-decoration: none;
+}
+
+.nav-link {
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #D96B2B;
+}
+
+.technical-grid {
+  background-image:
+    linear-gradient(rgba(131, 169, 201, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(131, 169, 201, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.profile-frame {
+  border: 1px solid #40515F;
+  padding: 8px;
+  background: #18232D;
+}
+
+.profile-frame img {
+  display: block;
+}
+
+.skill-card {
+  background: #101820;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 28px;
+  min-height: 230px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-card:hover {
+  border-color: #83A9C9;
+  transform: translateY(-4px);
+}
+
+.project-card {
+  background: #18232D;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: #83A9C9;
+  transform: translateY(-4px);
+}
+
+.project-image {
+  height: 210px;
+  background: #22313D;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-frame {
+  background: #101820;
+  border: 1px solid #40515F;
+  padding: 8px;
+}
+
+.video-frame video {
+  display: block;
+  background: #000000;
+}
+
+a:focus-visible {
+  outline: 2px solid #D96B2B;
+  outline-offset: 4px;
+}
+
+@media (max-width: 640px) {
+  .project-image {
+    height: 190px;
+  }
+
+  .skill-card {
+    min-height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
